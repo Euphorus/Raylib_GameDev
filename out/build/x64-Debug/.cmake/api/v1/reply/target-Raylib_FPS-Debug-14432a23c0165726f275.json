@@ -82,16 +82,16 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 5,
-					"define" : "ASSETS_PATH=\"C:/Users/lonew/OneDrive/Documents/GitHub/Raylib_GameDev/assets/\""
-				},
-				{
 					"backtrace" : 2,
 					"define" : "GRAPHICS_API_OPENGL_33"
 				},
 				{
 					"backtrace" : 2,
 					"define" : "PLATFORM_DESKTOP"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "RESOURCES_PATH=\"C:/Users/lonew/OneDrive/Documents/GitHub/Raylib_GameDev/resouces/\""
 				}
 			],
 			"includes" : 

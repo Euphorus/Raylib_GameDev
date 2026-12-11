@@ -50,7 +50,7 @@ cmake_ninja_workdir = C$:\Users\lonew\OneDrive\Documents\GitHub\Raylib_GameDev\o
 build cmake_object_order_depends_target_Raylib_FPS: phony || cmake_object_order_depends_target_glfw cmake_object_order_depends_target_raylib
 
 build CMakeFiles\Raylib_FPS.dir\src\main.c.obj: C_COMPILER__Raylib_FPS_unscanned_Debug C$:\Users\lonew\OneDrive\Documents\GitHub\Raylib_GameDev\src\main.c || cmake_object_order_depends_target_Raylib_FPS
-  DEFINES = -DASSETS_PATH=\"C:/Users/lonew/OneDrive/Documents/GitHub/Raylib_GameDev/assets/\" -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP
+  DEFINES = -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DRESOURCES_PATH=\"C:/Users/lonew/OneDrive/Documents/GitHub/Raylib_GameDev/resouces/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1
   INCLUDES = -IC:\Users\lonew\OneDrive\Documents\GitHub\Raylib_GameDev\src -IC:\Users\lonew\OneDrive\Documents\GitHub\Raylib_GameDev\out\build\x64-Debug\_deps\raylib-src\src
   OBJECT_DIR = CMakeFiles\Raylib_FPS.dir
